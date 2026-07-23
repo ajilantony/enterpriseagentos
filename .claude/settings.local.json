@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.copilotagentops.com)",
+      "WebFetch(domain:www.youtube.com)",
+      "WebSearch",
+      "WebFetch(domain:aidbagentos.ai)",
+      "WebFetch(domain:www.franksworld.com)",
+      "Bash(curl -s -L \"https://www.copilotagentops.com/\")",
+      "Bash(curl -sv -L \"https://www.copilotagentops.com/\" -o /tmp/site.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -L --ssl-no-revoke \"https://www.copilotagentops.com/\" -o \"/tmp/site.html\")",
+      "Bash(curl -s -L --ssl-no-revoke \"https://www.copilotagentops.com/docs.html\" -o \"/tmp/docs.html\")",
+      "Bash(mkdir -p \"C:/Projects/AgentOps/copilotagentops.com/.claude\" 2>&1; ls -la \"C:/Projects/AgentOps/copilotagentops.com\")",
+      "Bash(find /c/Users/Ajil.Antony/AppData/Local/Temp -iname \"*.png\" -newermt \"-10 minutes\" 2>/dev/null | head -20)",
+      "Bash(find /c/Users/Ajil.Antony/AppData -iname \"*.png\" -newermt \"-15 minutes\" 2>/dev/null | grep -iv \"node_modules\" | head -30)",
+      "Bash(find /c/Users -maxdepth 6 -iname \"*.png\" -newermt \"-20 minutes\" 2>/dev/null | head -30; echo \"---\"; find \"C:/Users/AJIL~1.ANT/AppData/Local/Temp/claude\" -iname \"*.png\" -newermt \"-30 minutes\" 2>/dev/null)"
+    ]
+  }
+}

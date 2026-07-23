@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Copilot AgentOps | The Enterprise Agent Operating System for GitHub Copilot</title>
+    <meta
+      name="description"
+      content="Copilot AgentOps gives GitHub Copilot an enterprise agent operating system: identity, context, skills, memory, connections, verification, and automation — delivered through a reusable library and an MCP server for VS Code."
+    />
+    <meta property="og:title" content="Copilot AgentOps — Enterprise Agent Operating System" />
+    <meta
+      property="og:description"
+      content="A 7-layer operating system for GitHub Copilot: reusable instructions, prompts, agents, and skills, plus an MCP server for in-editor discovery."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.copilotagentops.com" />
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark">CAO</span>
+          <div>
+            <p class="brand-name">Copilot AgentOps</p>
+            <p class="brand-tag">Enterprise Agent Operating System</p>
+          </div>
+        </a>
+        <nav class="nav" id="site-nav">
+          <a href="#overview">Overview</a>
+          <a href="#concept">Concept</a>
+          <a href="#framework">Framework</a>
+          <a href="#how">How It Works</a>
+          <a href="#parts">What's Inside</a>
+          <a href="#resources">Resources</a>
+          <a href="docs.html">Docs</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a class="button ghost" href="#get-started">Get Started</a>
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="overview">
+        <div class="container hero-grid">
+          <div class="hero-text" data-reveal>
+            <p class="eyebrow">Enterprise Agent Operating System</p>
+            <h1>Move beyond prompts.<br /><span class="h1-sub">Build enterprise-ready digital workers with an <span class="text-gradient">AI Agent Operating System.</span></span></h1>
+            <p class="lead">
+              As every team wires up AI coding agents, the tool stops being the differentiator —
+              the operating system running underneath it is: identity, context, skills, memory,
+              connections, verification, and automation. <strong>Copilot AgentOps</strong> is that
+              operating system, adapted specifically for GitHub Copilot and your SDLC.
+            </p>
+            <div class="cta-row">
+              <a class="button" href="#concept">Why an operating system</a>
+              <a class="button ghost" href="#adaptation">See Copilot AgentOps</a>
+            </div>
+            <div class="badge-row">
+              <span class="badge">Enterprise Agent OS</span>
+              <span class="badge">Adapted for GitHub Copilot</span>
+              <span class="badge">Built for the SDLC</span>
+            </div>
+          </div>
+          <div class="hero-card" data-reveal>
+            <div class="card stack-card">
+              <div class="card-header">
+                <span>Agent Operating System Stack</span>
+              </div>
+              <ol class="stack">
+                <li style="--i:0"><span class="stack-dot"></span><p>Automation</p></li>
+                <li style="--i:1"><span class="stack-dot"></span><p>Verification</p></li>
+                <li style="--i:2"><span class="stack-dot"></span><p>Connections</p></li>
+                <li style="--i:3"><span class="stack-dot"></span><p>Memory</p></li>
+                <li style="--i:4"><span class="stack-dot"></span><p>Skills</p></li>
+                <li style="--i:5"><span class="stack-dot"></span><p>Context</p></li>
+                <li style="--i:6"><span class="stack-dot"></span><p>Identity</p></li>
+              </ol>
+              <p class="stack-caption">Every layer runs on plain, versioned, git-native files.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONCEPT: WHY AN ENTERPRISE AGENT OPERATING SYSTEM -->
+      <section class="section concept" id="concept">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">The Concept</p>
+            <h2>Why every enterprise running AI agents needs an operating system</h2>
+            <p class="section-sub">
+              An <strong>Enterprise Agent Operating System</strong> is the execution environment
+              that governs how AI agents operate across an organization — the identity, shared
+              context, reusable skills, memory, integrations, verification, and automation that
+              let agents act safely and consistently at scale. As agent tooling converges on the
+              same capabilities everywhere, this underlying system — not the tool you picked — is
+              what actually compounds.
+            </p>
+          </div>
+          <div class="compare-grid" data-reveal>
+            <div class="compare-card compare-bad">
+              <p class="compare-label">Without an Agent OS</p>
+              <ul class="list">
+                <li>Prompts and instructions reinvented in every repo</li>
+                <li>Agent behavior drifts from team to team</li>
+                <li>No memory of past decisions between sessions</li>
+                <li>No audit trail for what an agent changed, or why</li>
+              </ul>
+            </div>
+            <div class="compare-card compare-good">
+              <p class="compare-label">With an Agent Operating System</p>
+              <ul class="list">
+                <li>One system every agent and team inherits from</li>
+                <li>Consistent identity and guardrails, org-wide</li>
+                <li>Context and memory persist across sessions and tools</li>
+                <li>Every action versioned, reviewed, and traceable</li>
+              </ul>
+            </div>
+          </div>
+          <p class="concept-bridge" data-reveal>
+            This is exactly the model Copilot AgentOps brings to GitHub Copilot.
+            <a class="link-arrow" href="#adaptation">See the adaptation ↓</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ADAPTATION: COPILOT AGENTOPS -->
+      <section class="section adaptation" id="adaptation">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">Meet Copilot AgentOps</p>
+            <h2>The Enterprise Agent Operating System, adapted for your SDLC</h2>
+            <p class="section-sub">
+              Copilot AgentOps takes the same seven layers and applies them specifically to
+              GitHub Copilot: a curated repository of reusable assets plus an MCP server that
+              lets VS Code teams discover and import them without leaving the editor.
+            </p>
+          </div>
+          <div class="badge-row center" data-reveal>
+            <span class="badge">Reusable assets</span>
+            <span class="badge">MCP Server</span>
+            <span class="badge">7-Layer Framework</span>
+          </div>
+          <div class="cta-row center" data-reveal>
+            <a class="button" href="https://github.com/ajilantony/copilot-agentops" target="_blank" rel="noreferrer">Explore the repos</a>
+            <a class="button ghost" href="#framework">See the seven layers</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7-LAYER FRAMEWORK -->
+      <section class="section framework" id="framework">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">The Framework</p>
+            <h2>Seven Layers of an Enterprise Agent Operating System</h2>
+            <p class="section-sub">
+              How Copilot AgentOps implements each layer of that operating system — identity,
+              context, skills, memory, connections, verification, and automation — mapped to how
+              enterprise teams actually run GitHub Copilot at scale.
+            </p>
+          </div>
+          <div class="layer-grid">
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">01</span>
+              <h3>Identity</h3>
+              <p class="layer-role">Agent profiles &amp; guardrails</p>
+              <p>
+                Define who each Copilot agent is, its scope, tone, and rules — once — so every
+                repo inherits the same behavior instead of re-explaining it in every prompt.
+              </p>
+              <span class="layer-source">Delivered by: Agent profiles</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">02</span>
+              <h3>Context</h3>
+              <p class="layer-role">Org knowledge layer</p>
+              <p>
+                Instructions that capture your architecture, coding standards, and conventions
+                so Copilot reasons with real context instead of generic defaults.
+              </p>
+              <span class="layer-source">Delivered by: Instructions</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">03</span>
+              <h3>Skills</h3>
+              <p class="layer-role">Reusable workflows</p>
+              <p>
+                A library of versioned, tested prompts and skills for the tasks your teams
+                repeat daily — code review, migration, test generation, and more.
+              </p>
+              <span class="layer-source">Delivered by: Prompts &amp; skills</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">04</span>
+              <h3>Memory</h3>
+              <p class="layer-role">Continuity across sessions</p>
+              <p>
+                Decisions and history persist between sessions so agents build on prior work
+                instead of starting cold every time a developer opens the editor.
+              </p>
+              <span class="layer-source">Delivered by: Hooks &amp; collections</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">05</span>
+              <h3>Connections</h3>
+              <p class="layer-role">In-editor integration</p>
+              <p>
+                The MCP server lets VS Code discover and pull every asset directly into the
+                editor, connecting Copilot to the rest of your toolchain.
+              </p>
+              <span class="layer-source">Delivered by: MCP server</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">06</span>
+              <h3>Verification</h3>
+              <p class="layer-role">Safety &amp; compliance</p>
+              <p>
+                Every asset lives in Git, reviewed and versioned, with a clear history of what
+                changed, when, and why — before it's trusted in production repos.
+              </p>
+              <span class="layer-source">Delivered by: Versioned repository</span>
+            </article>
+            <article class="layer-card" data-reveal>
+              <span class="layer-index">07</span>
+              <h3>Automation</h3>
+              <p class="layer-role">Accelerated SDLC</p>
+              <p>
+                Once the layers are in place, Copilot moves from a chat assistant to an
+                automated participant across planning, building, testing, and shipping.
+              </p>
+              <span class="layer-source">Delivered by: Full accelerator</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT'S INSIDE -->
+      <section class="section" id="parts">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">Two-Part Accelerator</p>
+            <h2>Built for Teams Who Want Speed and Consistency.</h2>
+          </div>
+          <div class="split">
+            <article class="panel" data-reveal>
+              <h3>1. Reusable GitHub Repository</h3>
+              <p>
+                A curated GitHub library of instructions, prompts, agents, skills, and
+                collections to standardize how Copilot is used across the SDLC.
+              </p>
+              <ul class="list">
+                <li>Project-ready instructions for development workflows.</li>
+                <li>Prompts tuned for analysis, planning, and delivery.</li>
+                <li>Agent profiles for specialized roles.</li>
+                <li>Skills you can reuse across projects.</li>
+              </ul>
+              <a
+                class="button ghost"
+                href="https://github.com/ajilantony/copilot-agentops"
+                target="_blank"
+                rel="noreferrer"
+                >Open the repository</a
+              >
+            </article>
+            <article class="panel" data-reveal>
+              <h3>2. MCP Server for VS Code</h3>
+              <p>
+                A dedicated MCP server that lets VS Code users search the library and insert
+                assets straight into their projects.
+              </p>
+              <ul class="list">
+                <li>Search instructions, prompts, agents, and skills.</li>
+                <li>Preview content without leaving VS Code.</li>
+                <li>Import assets into any repo in seconds.</li>
+                <li>Works alongside your existing Copilot workflows.</li>
+              </ul>
+              <figure class="screenshot panel-screenshot">
+                <img
+                  src="https://raw.githubusercontent.com/ajilantony/copilot-agentops/main/image-1.png"
+                  alt="Copilot AgentOps MCP server running in VS Code with tools and prompts listed"
+                  loading="lazy"
+                />
+                <figcaption class="muted">The MCP server live inside VS Code.</figcaption>
+              </figure>
+              <a
+                class="button ghost"
+                href="https://github.com/ajilantony/copilot-agentops-mcp"
+                target="_blank"
+                rel="noreferrer"
+                >View MCP server code</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">How It Works</p>
+            <h2>Accelerate the Journey from Discovery to Delivery</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item" data-reveal>
+              <span class="timeline-index">01</span>
+              <div>
+                <h4>Curate Once</h4>
+                <p>
+                  Maintain high-quality Copilot assets in a single GitHub repository that
+                  evolves with your best practices.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-reveal>
+              <span class="timeline-index">02</span>
+              <div>
+                <h4>Search Anywhere</h4>
+                <p>
+                  Developers query the MCP server directly inside VS Code to find the right
+                  instruction or prompt instantly.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-reveal>
+              <span class="timeline-index">03</span>
+              <div>
+                <h4>Apply Safely</h4>
+                <p>
+                  Add instructions, prompts, and agents to your repo with a consistent
+                  structure and naming.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-reveal>
+              <span class="timeline-index">04</span>
+              <div>
+                <h4>Accelerate SDLC</h4>
+                <p>
+                  Deliver faster with predictable Copilot behavior across planning, building,
+                  testing, and shipping.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ENTERPRISE / GOVERNANCE -->
+      <section class="section governance" id="governance">
+        <div class="container governance-grid">
+          <div data-reveal>
+            <p class="eyebrow">Enterprise-Ready</p>
+            <h2>Governance is built in, not bolted on.</h2>
+            <p class="section-sub">
+              The Verification layer means every instruction, prompt, and agent profile is a
+              reviewable, versioned file in Git — so security and platform teams get the
+              traceability they need without slowing developers down.
+            </p>
+          </div>
+          <div class="governance-cards" data-reveal>
+            <div class="governance-card">
+              <h4>Git-native audit trail</h4>
+              <p>Every change to an agent's behavior is a commit, reviewable like any code change.</p>
+            </div>
+            <div class="governance-card">
+              <h4>Portable by design</h4>
+              <p>Plain text assets travel across tools and models instead of locking you into one harness.</p>
+            </div>
+            <div class="governance-card">
+              <h4>Consistent by default</h4>
+              <p>One source of truth means no team quietly drifts from your standards.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESOURCES -->
+      <section class="section" id="resources">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <p class="eyebrow">Resources</p>
+            <h2>Everything You Need to Get Started.</h2>
+          </div>
+          <div class="resource-grid">
+            <article class="resource" data-reveal>
+              <p class="resource-label">GitHub Repository</p>
+              <h3>Copilot AgentOps Library</h3>
+              <p>
+                Explore curated instructions, prompts, agents, skills, and collections for the
+                SDLC.
+              </p>
+              <a
+                class="button"
+                href="https://github.com/ajilantony/copilot-agentops"
+                target="_blank"
+                rel="noreferrer"
+                >Open library</a
+              >
+            </article>
+            <article class="resource" data-reveal>
+              <p class="resource-label">Instructions for VS Code</p>
+              <h3>Copilot AgentOps MCP</h3>
+              <p>Deploy the MCP server to deliver discovery and import inside VS Code.</p>
+              <a
+                class="button"
+                href="https://github.com/ajilantony/copilot-agentops-mcp"
+                target="_blank"
+                rel="noreferrer"
+                >Open MCP repo</a
+              >
+            </article>
+            <article class="resource" data-reveal>
+              <p class="resource-label">Documentation</p>
+              <h3>Install &amp; Quick Start</h3>
+              <p>Step-by-step docs for installing the MCP server and using every asset type.</p>
+              <a class="button" href="docs.html">Read the docs</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section callout" id="get-started">
+        <div class="container callout-grid">
+          <div data-reveal>
+            <h2>Bring the Enterprise Agent Operating System to Your Teams.</h2>
+            <p>
+              Standardize Copilot usage, reduce setup time, and keep your best practices close
+              to the editor.
+            </p>
+          </div>
+          <div class="cta-stack" data-reveal>
+            <a
+              class="button"
+              href="https://github.com/ajilantony/copilot-agentops"
+              target="_blank"
+              rel="noreferrer"
+              >Start with the library</a
+            >
+            <a
+              class="button ghost"
+              href="https://github.com/ajilantony/copilot-agentops-mcp"
+              target="_blank"
+              rel="noreferrer"
+              >Deploy the MCP server</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="brand-name">Copilot AgentOps</p>
+          <p class="muted">Enterprise Agent Operating System for GitHub Copilot</p>
+        </div>
+        <div class="footer-links">
+          <a href="#concept">Concept</a>
+          <a href="#framework">Framework</a>
+          <a href="https://github.com/ajilantony/copilot-agentops" target="_blank" rel="noreferrer">Library</a>
+          <a href="https://github.com/ajilantony/copilot-agentops-mcp" target="_blank" rel="noreferrer">MCP Server</a>
+          <a href="docs.html">Docs</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="muted">© 2026 Copilot AgentOps. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
